@@ -1,0 +1,29 @@
+body {
+    background-color: black;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    min-height: 100vh;
+    color: #f3f5f7;
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+}
+
+#hud {
+    display: flex;
+    gap: 24px;
+    font-size: 16px;
+}
+
+.hud-item span {
+    font-weight: bold;
+}
+
+canvas {
+    background-color: slateblue;
+    width: 512px;
+    height: 512px;
+    image-rendering: pixelated;
+}
